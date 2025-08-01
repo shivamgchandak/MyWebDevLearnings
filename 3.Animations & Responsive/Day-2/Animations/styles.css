@@ -1,0 +1,25 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+:root{
+    --dark-red:#981a2c;
+}
+
+.container{
+    border: 1px solid plum;
+    background-color: purple;
+    height: 300px;
+    width: 300px;
+    background-color: var(--dark-red);
+}
+
+.box{
+    border: 2px solid blue;
+    background-color: aqua;
+    color: orange;
+    --dark-red:#081425;
+    background-color: var(--dark-red);
+}

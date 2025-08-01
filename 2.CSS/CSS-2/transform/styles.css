@@ -1,0 +1,7 @@
+.box{
+    background-color: aqua;
+    /* transform: translate(10px,20px); */
+    /* transform: rotate(-20deg); */
+    margin: 200px;
+    transform: scale(1,4);
+}

@@ -1,0 +1,23 @@
+.container{
+    border: 3px solid red;
+    height: 500px;
+    width: 500px;
+    background-color: blueviolet; 
+
+    display: flex;
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    margin: 20px;
+    border: 2px solid aqua;
+    background-color: orange;
+    
+    transition: transform 1s ease 0s;
+}
+
+.box:hover{
+    /* background-color: orangered; */
+    transform: rotate(45deg);
+}
